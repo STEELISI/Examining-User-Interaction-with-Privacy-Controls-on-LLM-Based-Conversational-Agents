@@ -2,6 +2,8 @@
 
 Paper title: **Examining User Interaction with Privacy Controls on LLM-Based Conversational Agents**
 
+Artifacts HotCRP Id: #28
+
 Requested badge(s): Available, Functional, Reproduced.
 
 ## Description
